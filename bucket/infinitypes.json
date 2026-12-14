@@ -1,16 +1,16 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Ditado que transforma a fala em prompts para IAs de codificação.",
     "homepage": "https://github.com/HelioVieiraSilvaJr/InfiniTypes",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HelioVieiraSilvaJr/InfiniTypes/releases/download/v0.1.1/InfiniTypes-windows-x64.zip",
-            "hash": "8dec8f99c90ee370886d9de90800714f751fa87a274ffdbe0dbc05620fe4de7d"
+            "url": "https://github.com/HelioVieiraSilvaJr/InfiniTypes/releases/download/v0.1.2/InfiniTypes-windows-x64.zip",
+            "hash": "89c1c518f7df39dba4e0265f56bd1eba1d79b815d26265d48220887da21067ef"
         },
         "arm64": {
-            "url": "https://github.com/HelioVieiraSilvaJr/InfiniTypes/releases/download/v0.1.1/InfiniTypes-windows-arm64.zip",
-            "hash": "3102d5b0989e5363055f83e38d983481d53b6c72edccd0fe8946a4f7074e6ef5"
+            "url": "https://github.com/HelioVieiraSilvaJr/InfiniTypes/releases/download/v0.1.2/InfiniTypes-windows-arm64.zip",
+            "hash": "cb2efb1a5e6a80a34feb051a0e843e6e0114568564c1adf5f2656886cf8b5a25"
         }
     },
     "shortcuts": [
